@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Updated meta description to reflect advertising guidelines. Avoid medicinal claims and focus on comfort and hydration. -->
+    <meta name="description" content="A‑NEUK 2.1 Night Warming Facial Cream – 부드러운 온열감과 세라마이드 NP가 피부를 편안하게 감싸고 촉촉함을 선사합니다. 감귤껍질과 생강 성분이 자연에서 얻은 힘을 전해줍니다." />
+    <meta name="keywords" content="A‑NEUK 2.1, Night Warming Facial Cream, MA‑JIS, 온열 마사지 크림" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="A‑NEUK 2.1 – Night Warming Facial Cream" />
+    <!-- OG description aligned with ad guidelines: focus on sensory experience and hydration rather than claims of protection or treatment -->
+    <meta property="og:description" content="Experience the gentle warmth of A‑NEUK 2.1. Our night warming facial cream envelopes your skin in comfort with Ceramide NP and natural citrus peel and ginger extracts to help keep skin moisturized." />
+    <meta property="og:image" content="./assets/jar-quarter.png" />
+    <meta property="og:url" content="https://www.ma-jis.com/" />
+    <title>A‑NEUK 2.1 – Night Warming Facial Cream</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="./images/favicon.png" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="container nav-wrapper">
+        <div class="logo-wrapper">
+          <a href="#" class="logo">MA‑JIS</a>
+          <!-- tagline sits under the brand for a subtle touch -->
+          <span class="tagline">Make your days better</span>
+        </div>
+        <!-- Desktop navigation links -->
+        <ul class="nav-links">
+          <li><a href="#product" data-lang="ko">Product</a><a href="#product" data-lang="en" class="hidden">Product</a></li>
+          <li><a href="#ingredients" data-lang="ko">Ingredients</a><a href="#ingredients" data-lang="en" class="hidden">Ingredients</a></li>
+          <li><a href="#contact" data-lang="ko">Contact</a><a href="#contact" data-lang="en" class="hidden">Contact</a></li>
+        </ul>
+        <!-- Mobile hamburger button -->
+        <button id="hamburger" class="hamburger" aria-label="Toggle menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+        <button id="langToggle" class="lang-toggle">EN</button>
+      </div>
+      <!-- Mobile navigation overlay -->
+      <div id="mobileNav" class="mobile-nav">
+        <ul>
+          <li><a href="#product" data-lang="ko">Product</a><a href="#product" data-lang="en" class="hidden">Product</a></li>
+          <li><a href="#ingredients" data-lang="ko">Ingredients</a><a href="#ingredients" data-lang="en" class="hidden">Ingredients</a></li>
+          <li><a href="#contact" data-lang="ko">Contact</a><a href="#contact" data-lang="en" class="hidden">Contact</a></li>
+          <li><button id="mobileLangToggle" class="lang-toggle">EN</button></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-content container">
+        <div class="hero-text">
+          <h1 data-lang="ko">A‑NEUK 2.1<br /><span class="highlight">Night Warming Facial Cream</span></h1>
+          <h1 data-lang="en" class="hidden">A‑NEUK 2.1<br /><span class="highlight">Night Warming Facial Cream</span></h1>
+          <p data-lang="ko" class="subtitle">따뜻함을 디자인하다</p>
+          <p data-lang="en" class="subtitle hidden">Designing warmth for your skin</p>
+          <a href="#contact" class="cta-btn" data-lang="ko">지금 만나보기</a>
+          <a href="#contact" class="cta-btn hidden" data-lang="en">Learn&nbsp;more</a>
+        </div>
+        <!-- Hero product silhouette image -->
+        <div class="hero-image">
+          <img src="./assets/jar-quarter.png" alt="A-NEUK 2.1 jar" />
+        </div>
+      </div>
+    </header>
+
+    <!-- Product Section (formerly features) -->
+    <section id="product" class="section product">
+      <div class="container">
+        <h2 class="section-title" data-lang="ko">Product</h2>
+        <h2 class="section-title hidden" data-lang="en">Product</h2>
+        <p class="product-intro" data-lang="ko">제품 사진을 확인하세요. 나만의 사진을 추가할 수도 있습니다.</p>
+        <p class="product-intro hidden" data-lang="en">Browse our product shots or add your own.</p>
+        <!-- Product gallery grid -->
+        <div id="productGallery" class="product-gallery">
+          <img src="./assets/cream-swirls.png" alt="Cream swirls" class="product-image" />
+          <img src="./assets/texture-gray.png" alt="Soft texture" class="product-image" />
+          <img src="./assets/citrus-ginger.png" alt="Citrus and ginger still life" class="product-image" />
+        </div>
+        <!-- Image upload control -->
+        <div class="upload-area">
+          <label for="imageUpload" data-lang="ko">사진 추가:</label>
+          <label for="imageUpload" data-lang="en" class="hidden">Add images:</label>
+          <input type="file" id="imageUpload" multiple accept="image/*" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section id="ingredients" class="section ingredients">
+      <div class="container">
+        <h2 data-lang="ko" class="section-title">성분 및 노트</h2>
+        <h2 data-lang="en" class="section-title hidden">Ingredients & Formula Notes</h2>
+        <div class="ingredients-grid">
+          <!-- Heat Massage moved from benefits -->
+          <div class="ingredient">
+            <h3 data-lang="ko">온열감</h3>
+            <h3 data-lang="en" class="hidden">Warming Sensation</h3>
+            <p data-lang="ko">부드러운 온열감이 피부를 편안하게 감싸 바르는 순간의 경험을 높여줍니다. 따뜻한 감촉은 하루의 긴장을 풀어줍니다.</p>
+            <p data-lang="en" class="hidden">A gentle warming sensation envelops your skin for a comforting application. The warmth helps you unwind.</p>
+          </div>
+          <!-- Ceramide NP moved from benefits -->
+          <div class="ingredient">
+            <h3 data-lang="ko">세라마이드 NP</h3>
+            <h3 data-lang="en" class="hidden">Ceramide NP</h3>
+            <p data-lang="ko">자연 유래 세라마이드 NP가 피부 보습과 장벽 강화에 도움을 줍니다. 촉촉함을 오래 유지하여 건조함을 막아줍니다.</p>
+            <p data-lang="en" class="hidden">Naturally derived Ceramide NP helps moisturize your skin and reinforce its barrier, retaining hydration.</p>
+          </div>
+          <!-- Citrus Peel -->
+          <div class="ingredient">
+            <h3 data-lang="ko">감귤 껍질 추출물</h3>
+            <h3 data-lang="en" class="hidden">Mandarin Peel Extract</h3>
+            <p data-lang="ko">감귤 껍질에는 풍부한 항산화 성분이 함유되어 있어 피부를 건강하게 유지하는 데 도움을 줍니다.</p>
+            <p data-lang="en" class="hidden">Mandarin peel extract is rich in antioxidants that help keep skin looking healthy and radiant.</p>
+          </div>
+          <!-- Ginger -->
+          <div class="ingredient">
+            <h3 data-lang="ko">생강 추출물</h3>
+            <h3 data-lang="en" class="hidden">Ginger Extract</h3>
+            <p data-lang="ko">생강 추출물의 진저롤 성분은 피부를 생기 있고 활력 있게 가꾸는 데 도움을 줍니다.</p>
+            <p data-lang="en" class="hidden">Ginger extract’s gingerol helps your complexion look revitalized and vibrant.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Usage and FAQ sections removed as per updated requirements -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 data-lang="ko" class="section-title">문의</h2>
+        <h2 data-lang="en" class="section-title hidden">Contact</h2>
+        <p data-lang="ko">제품에 대한 문의는 아래 이메일로 보내주시거나 Google 폼을 이용해주세요.</p>
+        <p data-lang="en" class="hidden">For questions about the product, send us an email or use the Google form.</p>
+        <div class="contact-buttons">
+          <a href="mailto:contact@ma-jis.com" class="contact-btn" data-lang="ko">이메일 보내기</a>
+          <a href="mailto:contact@ma-jis.com" class="contact-btn hidden" data-lang="en">Email Us</a>
+          <a href="https://forms.gle/your-form-id" target="_blank" class="contact-btn" data-lang="ko">Google 폼</a>
+          <a href="https://forms.gle/your-form-id" target="_blank" class="contact-btn hidden" data-lang="en">Google Form</a>
+        </div>
+        <p class="contact-email">Email: <a href="mailto:contact@ma-jis.com">contact@ma-jis.com</a></p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>&copy; 2025 MA‑JIS. All rights reserved.</p>
+        <p data-lang="ko">본 사이트는 제품 및 브랜드 소개를 위한 것입니다. 개인정보는 최소한으로 수집되며, 보관 기간은 문의 처리 후 3개월입니다. 이용약관과 개인정보처리방침 전문은 요청 시 제공됩니다.</p>
+        <p data-lang="en" class="hidden">This site is intended for brand and product information only. Personal data is collected minimally and retained for 3 months after your inquiry. Full terms and privacy policy are available upon request.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
